@@ -1,5 +1,8 @@
 # Projeto Integrador de Software IoT — Casa Monitorada
 
+![node: 24+](https://img.shields.io/badge/node-24%2B-5FA04E?logo=nodedotjs&logoColor=white)
+![UFJF](https://img.shields.io/badge/UFJF-informational)
+
 Atividade prática do Capítulo 5 da disciplina Análise de Dados de
 Dispositivos IoT e de Sensores (1322010-2025.3-A, UFJF). Tema 3: automação
 residencial e eficiência energética.
